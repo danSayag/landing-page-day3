@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* ── Hero funnel: chips fly from the three source cards into the dashboard ── */
+@keyframes funnel-drop {
+  0%   { top: -0.5rem; opacity: 0; scale: 1; }
+  15%  { opacity: 1; }
+  70%  { opacity: 1; }
+  100% { top: calc(100% - 0.5rem); opacity: 0; scale: 0.55; }
+}
+@keyframes funnel-x-mail    { from { left: 16.66%; } to { left: 50%; } }
+@keyframes funnel-x-freight { from { left: 83.33%; } to { left: 50%; } }
+
+.funnel-chip {
+  position: absolute;
+  top: -0.5rem;
+  translate: -50% 0;
+  white-space: nowrap;
+}
+.funnel-mail    { animation: funnel-drop 1.1s ease-in forwards, funnel-x-mail 1.1s ease-in forwards; }
+.funnel-pkg     { left: 50%; animation: funnel-drop 1.1s ease-in forwards; }
+.funnel-freight { animation: funnel-drop 1.1s ease-in forwards, funnel-x-freight 1.1s ease-in forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .funnel-mail, .funnel-pkg, .funnel-freight { animation: none; opacity: 0; }
+}
+
+/* ── Feature detail: dashboard panel swap on scroll ── */
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+.panel-swap { animation: panel-in 0.45s ease; }
