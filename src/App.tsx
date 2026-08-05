@@ -6,6 +6,7 @@ import Reveal from './components/Reveal'
 import Home from './pages/Home'
 import Pricing from './pages/Pricing'
 import FeaturesPage from './pages/Features'
+import Contact from './pages/Contact'
 
 // On navigation: scroll to the URL hash target if there is one, otherwise to the top
 function ScrollManager() {
@@ -36,6 +37,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/features" element={<FeaturesPage />} />
+            <Route path="/contact" element={<Contact />} />
           </Routes>
         </main>
         <Reveal><Footer /></Reveal>

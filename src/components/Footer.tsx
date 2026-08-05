@@ -17,6 +17,7 @@ export default function Footer() {
           <Link to="/features" className="transition hover:text-blue-500">Features</Link>
           <Link to="/pricing" className="transition hover:text-blue-500">Pricing</Link>
           <Link to="/#testimonials" className="transition hover:text-blue-500">Testimonials</Link>
+          <Link to="/contact" className="transition hover:text-blue-500">Contact</Link>
         </nav>
         <p className="text-xs text-gray-400">© {new Date().getFullYear()} ParcelPilot. All rights reserved.</p>
       </div>
